@@ -253,9 +253,9 @@ pnpm --filter catalog exec playwright install chromium
 pnpm verify     # purity, build, typecheck, test, packaging
 ```
 
-`pnpm install` installs a pre-commit hook that runs the purity check. It also runs in
-CI, but CI runs after a push, and the thing it looks for cannot be taken back once it
-has reached a public remote.
+`pnpm install` installs a pre-commit hook that runs the purity check. There is no CI:
+the check has to run before a commit, because what it looks for cannot be taken back
+once it has reached a public remote.
 
 ## Licence
 
